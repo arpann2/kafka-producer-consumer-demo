@@ -1,7 +1,7 @@
-![Status: Learning](https://img.shields.io/badge/Status-Learning-success)
+![Status: Learning](https://img.shields.io/badge/Status-Learning-blue)
+
 ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-4.0-000000?logo=apachekafka&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.1-6DB33F?logo=springboot&logoColor=white)
-![Java](https://img.shields.io/badge/Java-21-007396?logo=openjdk&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
 
 # Driver Location Event Streaming — Kafka Demo
